@@ -12,8 +12,9 @@ LOCAL_SRC_FILES := \
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)
 
 ifneq ($(BOARD_USE_KHRONOS_OMX_HEADER),true)
+# ICS keeps the Android OMX headers in frameworks/base
 LOCAL_C_INCLUDES += \
-	frameworks/native/include/media/openmax
+	frameworks/base/include/media/stagefright/openmax
 endif
 
 LOCAL_C_INCLUDES += \

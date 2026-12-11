@@ -19,7 +19,7 @@
 #include <cutils/log.h>
 
 #include <system/graphics.h>
-#include <media/openmax/OMX_IVCommon.h>
+#include <OMX_IVCommon.h>
 #include "Exynos_OMX_Def.h"
 
 #include "csc.h"
