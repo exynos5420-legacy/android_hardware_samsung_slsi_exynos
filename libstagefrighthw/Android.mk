@@ -20,10 +20,18 @@ LOCAL_SRC_FILES := \
 
 LOCAL_CFLAGS += $(PV_CFLAGS_MINUS_VISIBILITY)
 
+ifeq ($(PLATFORM_VERSION),4.0.4)
+# ICS: plugin and OpenMAX IL headers live in frameworks/base
+LOCAL_C_INCLUDES:= \
+      hardware/samsung_slsi/openmax/include/ics_compat \
+      frameworks/base/include/media/stagefright \
+      frameworks/base/include/media/stagefright/openmax
+else
 LOCAL_C_INCLUDES:= \
       frameworks/native/include/media/hardware \
       frameworks/native/include/media/openmax \
       frameworks/native/include
+endif
 
 LOCAL_SHARED_LIBRARIES :=    \
         libbinder            \
