@@ -96,6 +96,9 @@ unsigned int omx_2_hal_pixel_format(
     case OMX_COLOR_Format32bitBGRA8888:
         hal_format = HAL_PIXEL_FORMAT_CUSTOM_ARGB_8888;
         break;
+    case OMX_COLOR_Format16bitRGB565:
+        hal_format = HAL_PIXEL_FORMAT_RGB_565;
+        break;
     default:
         hal_format = HAL_PIXEL_FORMAT_YCbCr_420_P;
         break;
